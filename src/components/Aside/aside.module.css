@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: 17.625rem;
+  width: 17.625rem;
   min-height: 100vh;
   gap: 3.625rem;
 
@@ -22,4 +22,14 @@
 .footer {
   max-width: 90%;
   background-color: var(--neutral-header);
+}
+
+@media (max-width: 71.1875rem) {
+  .aside {
+    width: 3.75rem;
+  }
+
+  .footer {
+    display: none;
+  }
 }

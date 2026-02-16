@@ -32,14 +32,14 @@ export function App() {
             <Card.Header>Orçamento diário disponível:</Card.Header>
             <Card.Body>R$200</Card.Body>
           </Card>
-          <Card>
+          {/* <Card>
             <Card.Header>Orçamento diário disponível:</Card.Header>
             <Card.Body>R$200</Card.Body>
           </Card>
           <Card>
             <Card.Header>Orçamento diário disponível:</Card.Header>
             <Card.Body>R$200</Card.Body>
-          </Card>
+          </Card> */}
         </Section>
       </Main>
     </Container>
