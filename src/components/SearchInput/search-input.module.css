@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 5rem;
+  max-width: 55.875rem;
+  gap: 1rem;
+  padding: 0.71875rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--neutral-header);
+}
+
+.input {
+  border: none;
+  background-color: var(--neutral-header);
+  color: var(--neutral-text);
+  font-size: 1.4em;
+}
+
+.input::placeholder {
+  color: var(--neutral-text);
+}

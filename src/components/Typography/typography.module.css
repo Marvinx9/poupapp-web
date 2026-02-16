@@ -1,0 +1,17 @@
+.h1 {
+  font-weight: 700;
+  font-size: 1.9375em;
+  line-height: 1.2;
+  color: var(--neutral-text);
+}
+
+.h2 {
+  color: var(--neutral-text);
+}
+
+.p {
+  color: var(--neutral-text);
+  font-weight: 400;
+  font-size: 1em;
+  line-height: 1.2;
+}
