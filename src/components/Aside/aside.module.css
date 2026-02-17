@@ -3,6 +3,7 @@
   flex-direction: column;
   align-items: center;
   width: 17.625rem;
+  min-width: 10rem;
   min-height: 100vh;
   gap: 3.625rem;
 
@@ -19,17 +20,38 @@
   background-color: var(--neutral-header);
 }
 
+.logo_smal {
+  display: none;
+}
+
 .footer {
   max-width: 90%;
   background-color: var(--neutral-header);
 }
 
-@media (max-width: 71.1875rem) {
+@media (max-width: 48rem) {
   .aside {
+    margin-top: 4rem;
     width: 3.75rem;
   }
 
   .footer {
+    display: none;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .logo_smal {
+    display: block;
+    margin: 1.5rem 1.15875rem;
+    background-color: var(--neutral-header);
+  }
+}
+
+@media (max-width: 22.5rem) {
+  .aside {
     display: none;
   }
 }

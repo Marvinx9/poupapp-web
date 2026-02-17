@@ -15,9 +15,15 @@
   border: none;
   background-color: var(--neutral-header);
   color: var(--neutral-text);
-  font-size: 1.4em;
+  font-size: 1.375em;
 }
 
 .input::placeholder {
   color: var(--neutral-text);
+}
+
+@media (max-width: 48rem) {
+  .container {
+    margin-top: 4rem;
+  }
 }

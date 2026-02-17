@@ -2,6 +2,13 @@
   display: flex;
   flex-wrap: nowrap;
   max-width: 75rem;
+  width: 100%;
   margin: 0 auto;
   gap: 1.5rem;
+}
+
+@media (max-width: 48rem) {
+  .container {
+    max-width: 40.5rem;
+  }
 }

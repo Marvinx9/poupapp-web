@@ -8,3 +8,9 @@
   max-width: 55.875rem;
   border: none;
 }
+
+@media (max-width: 48rem) {
+  .container {
+    flex-wrap: wrap;
+  }
+}
